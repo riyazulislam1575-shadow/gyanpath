@@ -1,55 +1,21 @@
 <!doctype html>
 <html lang="bn">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>জ্ঞানপাঠ · অ্যাডমিন প্যানেল</title>
-  <style>
-
-  @font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/hind-siliguri-400.woff2') format('woff2');}
-  @font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/hind-siliguri-700.woff2') format('woff2');}
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: 'Hind Siliguri', sans-serif; background: #f6f7f2; color: #22322a; }
-  a { color: #1e5c3f; }
-  .top { display: flex; align-items: center; gap: 14px; padding: 14px 22px; background: #0d3b2e; color: #f3f1e4; }
-  .top strong { font-size: 17px; }
-  .top .back { margin-left: auto; color: #e6cd86; text-decoration: none; font-size: 13px; border: 1px solid rgba(230,205,134,.5); border-radius: 8px; padding: 7px 13px; }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 22px 18px 90px; }
-  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
-  .tab { padding: 9px 16px; border: 1px solid #dfe5da; border-radius: 9px; background: #fff; color: #1e5c3f; font-size: 13.5px; font-weight: 600; cursor: pointer; font-family: inherit; }
-  .tab.is-active { background: #1e5c3f; color: #fff; border-color: #1e5c3f; }
-  .panel { display: none; }
-  .panel.is-active { display: block; }
-  .card { background: #fff; border: 1px solid #e3e8df; border-radius: 14px; padding: 18px; margin-bottom: 14px; }
-  .card h3 { margin: 0 0 10px; color: #0d3b2e; font-size: 15.5px; }
-  .row { display: flex; flex-wrap: wrap; gap: 12px; }
-  .field { flex: 1 1 220px; display: flex; flex-direction: column; gap: 5px; margin-bottom: 10px; }
-  .field.wide { flex-basis: 100%; }
-  label { font-size: 12px; color: #6b7a70; font-weight: 600; }
-  input, select, textarea { font-family: inherit; font-size: 13.5px; padding: 9px 11px; border: 1px solid #d9e0d4; border-radius: 9px; background: #fbfcf9; color: #22322a; }
-  textarea { min-height: 84px; resize: vertical; line-height: 1.7; }
-  .btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 15px; border: 0; border-radius: 9px; background: #1e5c3f; color: #fff; font-size: 13px; font-weight: 600; cursor: pointer; font-family: inherit; }
-  .btn.ghost { background: #eef2ea; color: #1e5c3f; border: 1px solid #d9e0d4; }
-  .btn.danger { background: #b3543f; }
-  .btn.small { padding: 6px 10px; font-size: 12px; }
-  .list-item { display: flex; align-items: center; gap: 12px; padding: 11px 12px; border: 1px solid #e7ece3; border-radius: 10px; margin-bottom: 8px; background: #fbfcf9; }
-  .list-item .t { flex: 1; min-width: 0; }
-  .list-item .t strong { display: block; font-size: 13.5px; }
-  .list-item .t small { color: #7b897f; font-size: 11.5px; }
-  .status { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); background: #173e31; color: #fff; padding: 11px 17px; border-radius: 10px; font-size: 13px; opacity: 0; pointer-events: none; transition: opacity .25s; max-width: 92vw; }
-  .status.show { opacity: 1; }
-  .hint { background: #f4f1e6; border-left: 3px solid #c9a227; border-radius: 0 10px 10px 0; padding: 12px 15px; font-size: 12.5px; line-height: 1.85; color: #54664f; margin-bottom: 14px; }
-  .subhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 20px 0 10px; }
-  .subhead h4 { margin: 0; color: #0d3b2e; font-size: 14px; }
-  .block-row { display: flex; gap: 10px; margin-bottom: 10px; align-items: flex-start; }
-  .block-row select { flex: 0 0 120px; }
-  .block-row textarea { flex: 1; }
-  </style>
-</head>
-<body>
-  <div id="root"></div>
-  <script src="assets/data.js"></script>
-  <script src="assets/admin-bundle.js"></script>
-</body>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="robots" content="noindex" />
+        <link
+            rel="icon"
+            type="image/svg+xml"
+            href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww%2Ew3%2Eorg%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230d3b2e%22%2F%3E%3Cpath%20d%3D%22M29%2022c-2%2E6-2%2E4-6%2E4-3%2E6-12-3%2E6v25c5%2E6%200%209%2E4%201%2E2%2012%203%2E6z%22%20fill%3D%22%23f3f1e4%22%2F%3E%3Cpath%20d%3D%22M35%2022c2%2E6-2%2E4%206%2E4-3%2E6%2012-3%2E6v25c-5%2E6%200-9%2E4%201%2E2-12%203%2E6z%22%20fill%3D%22%23e6cd86%22%2F%3E%3C%2Fsvg%3E"
+        />
+        <link rel="apple-touch-icon" href="assets/icon-180.png" />
+        <link rel="alternate icon" href="assets/icon-192.png" />
+        <title>জ্ঞানপাঠ · অ্যাডমিন প্যানেল</title>
+        <link rel="stylesheet" href="assets/admin.css" />
+    </head>
+    <body>
+        <div id="root"></div>
+        <script src="assets/admin-bundle.js"></script>
+    </body>
 </html>
