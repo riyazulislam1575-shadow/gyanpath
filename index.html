@@ -1,56 +1,203 @@
 <!doctype html>
 <html lang="bn">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#173e31">
-  <meta name="description" content="বই, সারাংশ, ইসলামি জ্ঞান ও বাছাই করা প্রবন্ধ, সব বিনামূল্যে পড়ুন নিজের ভাষায়, নিজের সময়ে।">
-  <title>জ্ঞানপাঠ · প্রতিদিনের জ্ঞানের সঙ্গী</title>
-  <link rel="stylesheet" href="assets/app.css">
-  <script>try{var t=localStorage.getItem("gyanpath.theme");if(t==="dark"||(t==="system"&&window.matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark";else document.documentElement.dataset.theme="light";}catch(e){}</script>
-</head>
-<body>
-  <svg class="svg-sprite" aria-hidden="true">
-    <symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3.5 5.5A2.5 2.5 0 0 1 6 3h4a2 2 0 0 1 2 2v16a2 2 0 0 0-2-2H6a2.5 2.5 0 0 0-2.5 2.5zM20.5 5.5A2.5 2.5 0 0 0 18 3h-4a2 2 0 0 0-2 2v16a2 2 0 0 1 2-2h4a2.5 2.5 0 0 1 2.5 2.5z"/></symbol>
-    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></symbol>
-    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
-    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 8.9c0 5.1-8.8 10.4-8.8 10.4S3.2 14 3.2 8.9A4.7 4.7 0 0 1 12 6.2a4.7 4.7 0 0 1 8.8 2.7Z"/></symbol>
-    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
-<symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 19l-7-7 7-7"/></symbol>
-<symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M10.7 5.1A9.8 9.8 0 0 1 12 5c7 0 10 7 10 7a13.2 13.2 0 0 1-1.7 2.7"/><path d="M6.6 6.6A13.5 13.5 0 0 0 2 12s3 7 10 7a9.6 9.6 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/><path d="m2 2 20 20"/></symbol>
-    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
-    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
-    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></symbol>
-    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.3 5.7L19 10l-5.7 1.3L12 17l-1.3-5.7L5 10l5.7-1.3L12 3ZM19 16l.6 2.4L22 19l-2.4.6L19 22l-.6-2.4L16 19l2.4-.6L19 16ZM5 2l.6 2.4L8 5l-2.4.6L5 8l-.6-2.4L2 5l2.4-.6L5 2Z"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
-    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></symbol>
-    <symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 5.2a3.2 3.2 0 0 0-6.2 1.1A3.4 3.4 0 0 0 4 12.5a3.2 3.2 0 0 0 2.3 5.8A3.1 3.1 0 0 0 12 20M12 5.2a3.2 3.2 0 0 1 6.2 1.1 3.4 3.4 0 0 1 1.8 6.2 3.2 3.2 0 0 1-2.3 5.8A3.1 3.1 0 0 1 12 20M12 5v15M7.8 9.5c1.4 0 2.1.7 2.1 2M16.2 9.5c-1.4 0-2.1.7-2.1 2M8.2 15c1.2 0 1.9-.5 2.1-1.5M15.8 15c-1.2 0-1.9-.5-2.1-1.5"/></symbol>
-    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v16H6.5A2.5 2.5 0 0 1 4 17.5z"/><path d="M4 7h13a3 3 0 0 1 3 3v2h-5a2 2 0 0 0 0 4h5M16 14h.01"/></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.2 15.1A8.8 8.8 0 0 1 8.9 3.8 8.9 8.9 0 1 0 20.2 15.1Z"/><path d="m17 3 .6 1.8L19.5 5l-1.9.6L17 7.5l-.6-1.9-1.9-.6 1.9-.2L17 3Z"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
-    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3c3.6 4.4 6 7.6 6 10.4a6 6 0 0 1-12 0C6 10.6 8.4 7.4 12 3z"/></symbol>
-    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 9.5 12.5 4.5 20 4c.4 7.8-3.6 14.2-12 15z"/><path d="M5 19c2.8-4.8 6.6-7.8 10.6-9.4"/></symbol>
-    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
-    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/></symbol>
-    <symbol id="i-pen" viewBox="0 0 24 24"><path d="m4 20 4.5-1 11-11a2.1 2.1 0 0 0-3-3l-11 11L4 20Z"/><path d="m14.5 6.5 3 3"/></symbol>
-    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.7 8.3-2.3 5.1-5.1 2.3 2.3-5.1 5.1-2.3Z"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.3 4.3L19 6.8"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
-    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></symbol>
-    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
-    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4V4.5Z"/></symbol>
-    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></symbol>
-    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="m8.5 13-1 8 4.5-2.5 4.5 2.5-1-8"/></symbol>
-    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 13v-1a9 9 0 0 1 18 0v1"/><path d="M5 13h2v7H6a3 3 0 0 1-3-3v-2a2 2 0 0 1 2-2ZM19 13h-2v7h1a3 3 0 0 0 3-3v-2a2 2 0 0 0-2-2Z"/></symbol>
-    <symbol id="i-infinity" viewBox="0 0 24 24"><path d="M8.5 15.5 15.5 8.5M7 17a4 4 0 1 1 0-8c2 0 3.1 1.6 5 4 1.9 2.4 3 4 5 4a4 4 0 1 0 0-8c-2 0-3.1 1.6-5 4"/></symbol>
-  </svg>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#173e31" />
+        <meta
+            name="description"
+            content="বই, সারাংশ, ইসলামি জ্ঞান ও বাছাই করা প্রবন্ধ, সব বিনামূল্যে পড়ুন নিজের ভাষায়, নিজের সময়ে।"
+        />
+        <link
+            rel="icon"
+            type="image/svg+xml"
+            href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww%2Ew3%2Eorg%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230d3b2e%22%2F%3E%3Cpath%20d%3D%22M29%2022c-2%2E6-2%2E4-6%2E4-3%2E6-12-3%2E6v25c5%2E6%200%209%2E4%201%2E2%2012%203%2E6z%22%20fill%3D%22%23f3f1e4%22%2F%3E%3Cpath%20d%3D%22M35%2022c2%2E6-2%2E4%206%2E4-3%2E6%2012-3%2E6v25c-5%2E6%200-9%2E4%201%2E2-12%203%2E6z%22%20fill%3D%22%23e6cd86%22%2F%3E%3C%2Fsvg%3E"
+        />
+        <link rel="apple-touch-icon" href="assets/icon-180.png" />
+        <link rel="alternate icon" href="assets/icon-192.png" />
+        <title>জ্ঞানপাঠ · প্রতিদিনের জ্ঞানের সঙ্গী</title>
+        <link rel="stylesheet" href="assets/tailwind.css" />
+        <script>
+            try {
+                var t = localStorage.getItem('gyanpath.theme');
+                if (
+                    t === 'dark' ||
+                    (t === 'system' &&
+                        window.matchMedia('(prefers-color-scheme: dark)')
+                            .matches)
+                )
+                    document.documentElement.dataset.theme = 'dark';
+                else document.documentElement.dataset.theme = 'light';
+            } catch (e) {}
+        </script>
+    </head>
+    <body>
+        <svg class="svg-sprite" aria-hidden="true">
+            <symbol id="i-book-open" viewBox="0 0 24 24">
+                <path
+                    d="M12 7v14M3.5 5.5A2.5 2.5 0 0 1 6 3h4a2 2 0 0 1 2 2v16a2 2 0 0 0-2-2H6a2.5 2.5 0 0 0-2.5 2.5zM20.5 5.5A2.5 2.5 0 0 0 18 3h-4a2 2 0 0 0-2 2v16a2 2 0 0 1 2-2h4a2.5 2.5 0 0 1 2.5 2.5z"
+                />
+            </symbol>
+            <symbol id="i-search" viewBox="0 0 24 24">
+                <circle cx="10.8" cy="10.8" r="6.8" />
+                <path d="m16 16 4.5 4.5" />
+            </symbol>
+            <symbol id="i-bag" viewBox="0 0 24 24">
+                <path d="M5 8h14l1 13H4L5 8Z" />
+                <path d="M9 9V6a3 3 0 0 1 6 0v3" />
+            </symbol>
+            <symbol id="i-heart" viewBox="0 0 24 24">
+                <path
+                    d="M20.8 8.9c0 5.1-8.8 10.4-8.8 10.4S3.2 14 3.2 8.9A4.7 4.7 0 0 1 12 6.2a4.7 4.7 0 0 1 8.8 2.7Z"
+                />
+            </symbol>
+            <symbol id="i-arrow-right" viewBox="0 0 24 24">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+            </symbol>
+            <symbol id="i-arrow-left" viewBox="0 0 24 24">
+                <path d="M19 12H5M11 19l-7-7 7-7" />
+            </symbol>
+            <symbol id="i-eye-off" viewBox="0 0 24 24">
+                <path
+                    d="M10.7 5.1A9.8 9.8 0 0 1 12 5c7 0 10 7 10 7a13.2 13.2 0 0 1-1.7 2.7"
+                />
+                <path
+                    d="M6.6 6.6A13.5 13.5 0 0 0 2 12s3 7 10 7a9.6 9.6 0 0 0 5.4-1.6"
+                />
+                <path d="M9.9 9.9a3 3 0 0 0 4.2 4.2" />
+                <path d="m2 2 20 20" />
+            </symbol>
+            <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+                <path d="M7 17 17 7M8 7h9v9" />
+            </symbol>
+            <symbol id="i-chevron-right" viewBox="0 0 24 24">
+                <path d="m9 18 6-6-6-6" />
+            </symbol>
+            <symbol id="i-plus" viewBox="0 0 24 24">
+                <path d="M12 5v14M5 12h14" />
+            </symbol>
+            <symbol id="i-menu" viewBox="0 0 24 24">
+                <path d="M4 7h16M4 12h16M4 17h16" />
+            </symbol>
+            <symbol id="i-x" viewBox="0 0 24 24">
+                <path d="m18 6-12 12M6 6l12 12" />
+            </symbol>
+            <symbol id="i-sparkles" viewBox="0 0 24 24">
+                <path
+                    d="m12 3 1.3 5.7L19 10l-5.7 1.3L12 17l-1.3-5.7L5 10l5.7-1.3L12 3ZM19 16l.6 2.4L22 19l-2.4.6L19 22l-.6-2.4L16 19l2.4-.6L19 16ZM5 2l.6 2.4L8 5l-2.4.6L5 8l-.6-2.4L2 5l2.4-.6L5 2Z"
+                />
+            </symbol>
+            <symbol id="i-clock" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3.5 2" />
+            </symbol>
+            <symbol id="i-star" viewBox="0 0 24 24">
+                <path
+                    d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9L12 3Z"
+                />
+            </symbol>
+            <symbol id="i-brain" viewBox="0 0 24 24">
+                <path
+                    d="M12 5.2a3.2 3.2 0 0 0-6.2 1.1A3.4 3.4 0 0 0 4 12.5a3.2 3.2 0 0 0 2.3 5.8A3.1 3.1 0 0 0 12 20M12 5.2a3.2 3.2 0 0 1 6.2 1.1 3.4 3.4 0 0 1 1.8 6.2 3.2 3.2 0 0 1-2.3 5.8A3.1 3.1 0 0 1 12 20M12 5v15M7.8 9.5c1.4 0 2.1.7 2.1 2M16.2 9.5c-1.4 0-2.1.7-2.1 2M8.2 15c1.2 0 1.9-.5 2.1-1.5M15.8 15c-1.2 0-1.9-.5-2.1-1.5"
+                />
+            </symbol>
+            <symbol id="i-wallet" viewBox="0 0 24 24">
+                <path
+                    d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v16H6.5A2.5 2.5 0 0 1 4 17.5z"
+                />
+                <path
+                    d="M4 7h13a3 3 0 0 1 3 3v2h-5a2 2 0 0 0 0 4h5M16 14h.01"
+                />
+            </symbol>
+            <symbol id="i-moon" viewBox="0 0 24 24">
+                <path
+                    d="M20.2 15.1A8.8 8.8 0 0 1 8.9 3.8 8.9 8.9 0 1 0 20.2 15.1Z"
+                />
+                <path
+                    d="m17 3 .6 1.8L19.5 5l-1.9.6L17 7.5l-.6-1.9-1.9-.6 1.9-.2L17 3Z"
+                />
+            </symbol>
+            <symbol id="i-sun" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="4" />
+                <path
+                    d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+                />
+            </symbol>
+            <symbol id="i-drop" viewBox="0 0 24 24">
+                <path
+                    d="M12 3c3.6 4.4 6 7.6 6 10.4a6 6 0 0 1-12 0C6 10.6 8.4 7.4 12 3z"
+                />
+            </symbol>
+            <symbol id="i-leaf" viewBox="0 0 24 24">
+                <path d="M5 19C5 9.5 12.5 4.5 20 4c.4 7.8-3.6 14.2-12 15z" />
+                <path d="M5 19c2.8-4.8 6.6-7.8 10.6-9.4" />
+            </symbol>
+            <symbol id="i-monitor" viewBox="0 0 24 24">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+            </symbol>
+            <symbol id="i-briefcase" viewBox="0 0 24 24">
+                <rect x="3" y="7" width="18" height="14" rx="2" />
+                <path
+                    d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"
+                />
+            </symbol>
+            <symbol id="i-pen" viewBox="0 0 24 24">
+                <path d="m4 20 4.5-1 11-11a2.1 2.1 0 0 0-3-3l-11 11L4 20Z" />
+                <path d="m14.5 6.5 3 3" />
+            </symbol>
+            <symbol id="i-compass" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <path d="m15.7 8.3-2.3 5.1-5.1 2.3 2.3-5.1 5.1-2.3Z" />
+            </symbol>
+            <symbol id="i-check" viewBox="0 0 24 24">
+                <path d="m5 12 4.3 4.3L19 6.8" />
+            </symbol>
+            <symbol id="i-mail" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m4 7 8 6 8-6" />
+            </symbol>
+            <symbol id="i-user" viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M5 21a7 7 0 0 1 14 0" />
+            </symbol>
+            <symbol id="i-lock" viewBox="0 0 24 24">
+                <rect x="4" y="10" width="16" height="11" rx="2" />
+                <path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3" />
+            </symbol>
+            <symbol id="i-bookmark" viewBox="0 0 24 24">
+                <path
+                    d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4V4.5Z"
+                />
+            </symbol>
+            <symbol id="i-send" viewBox="0 0 24 24">
+                <path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13" />
+            </symbol>
+            <symbol id="i-globe" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <path
+                    d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"
+                />
+            </symbol>
+            <symbol id="i-award" viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="6" />
+                <path d="m8.5 13-1 8 4.5-2.5 4.5 2.5-1-8" />
+            </symbol>
+            <symbol id="i-headphones" viewBox="0 0 24 24">
+                <path d="M3 13v-1a9 9 0 0 1 18 0v1" />
+                <path
+                    d="M5 13h2v7H6a3 3 0 0 1-3-3v-2a2 2 0 0 1 2-2ZM19 13h-2v7h1a3 3 0 0 0 3-3v-2a2 2 0 0 0-2-2Z"
+                />
+            </symbol>
+            <symbol id="i-infinity" viewBox="0 0 24 24">
+                <path
+                    d="M8.5 15.5 15.5 8.5M7 17a4 4 0 1 1 0-8c2 0 3.1 1.6 5 4 1.9 2.4 3 4 5 4a4 4 0 1 0 0-8c-2 0-3.1 1.6-5 4"
+                />
+            </symbol>
+        </svg>
 
-  <div id="root"></div>
+        <div id="root"></div>
 
-  <script src="assets/data.js"></script>
-  <script src="assets/bundle.js"></script>
-</body>
+        <script src="assets/bundle.js"></script>
+    </body>
 </html>
